@@ -1,0 +1,369 @@
+{
+  "menu": {
+    "admin": [
+      {
+        "url": "/admin/dashboard",
+        "name": "Dashboard",
+        "icon": "menu-icon tf-icons bx bx-home-circle",
+        "slug": "authenticated.admin.dashboard",
+        "permissions": [  "view-role","create-role","update-role","delete-role"]
+      },
+      {
+        "menuHeader": "Manage Users",
+        "permissions": [
+          "view-user",
+          "view-role",
+          "view-permission"
+        ]
+      },
+      {
+        "name": "Manage Users,",
+        "icon": "menu-icon tf-icons bx bx-user",
+        "slug": [
+          "authenticated.admin.manage.users.user-management",
+          "authenticated.admin.manage.users.show",
+          "authenticated.admin.manage.roles.index",
+          "authenticated.admin.manage.roles.show",
+          "authenticated.admin.manage.permissions.permission-management",
+          "authenticated.admin.manage.permissions.show"
+        ],
+        "permissions": [
+          "view-user",
+          "view-role",
+          "view-permission"
+        ],
+        "submenu": [
+          {
+            "url": "/admin/manage/users/user-management",
+            "name": "Users",
+            "slug": "authenticated.admin.manage.users.user-management",
+            "permissions": [
+              "view-user"
+            ]
+          },
+          {
+            "url": "/admin/manage/roles",
+            "name": "Roles",
+            "slug": "authenticated.admin.manage.roles.index",
+            "permissions": [
+              "view-role"
+            ]
+          },
+          {
+            "url": "/admin/manage/permissions/permission-management",
+            "name": "Permissions",
+            "slug": "authenticated.admin.manage.permissions.permission-management",
+            "permissions": [
+              "view-permission"
+            ]
+          }
+        ]
+      },
+      {
+        "menuHeader": "Settings",
+        "permissions": [
+          "view-settings",
+          "view-category",
+          "view-language"
+        ]
+      },
+      {
+        "name": "General Settings",
+        "icon": "menu-icon tf-icons bx bx-cog",
+        "slug": [
+          "authenticated.admin.general.settings",
+          "authenticated.admin.general.categories.category-management",
+          "authenticated.admin.general.categories.category-show",
+          "authenticated.admin.general.languages.language-management",
+          "authenticated.admin.general.languages.language-show",
+          "authenticated.admin.general.accountconfig.account-config-management"
+        ],
+        "permissions": [
+          "view-settings",
+          "view-category",
+          "view-language",
+          "view-account-config"
+        ],
+        "submenu": [
+          {
+            "url": "/admin/general/settings",
+            "name": "Settings",
+            "slug": "authenticated.admin.general.settings",
+            "permissions": [
+              "manage-settings"
+            ]
+          },
+          {
+            "url": "/admin/general/categories/category-management",
+            "name": "Categories",
+            "slug": "authenticated.admin.general.categories.category-management",
+            "permissions": [
+              "view-category"
+            ]
+          },
+          {
+            "url": "/admin/general/languages/language-management",
+            "name": "Languages",
+            "slug": "authenticated.admin.general.languages.language-management",
+            "permissions": [
+              "view-language"
+            ]
+          },
+          {
+            "url": "/admin/general/accountconfigs/account-config-management",
+            "name": "Account Config",
+            "slug": "authenticated.admin.general.accountconfig.account-config-management",
+            "permissions": [
+              "view-account-config"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Funds",
+        "icon": "menu-icon tf-icons bx bx-cog",
+        "slug": [
+          "authenticated.admin.general.funds.history-management"
+        ],
+        "permissions": [
+          "view-fund"
+        ],
+        "submenu": [
+          {
+            "url": "admin/general/funds/history-management",
+            "name": "Fund History",
+            "slug": "authenticated.admin.general.funds.history-management",
+            "permissions": [
+              "view-fund"
+            ]
+          }
+
+        ]
+      },
+      {
+        "url": "/admin/general/tickets/ticket-management",
+        "name": "Tickets",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.admin.general.tickets.ticket-management",
+        "permissions": [
+          "view-ticket"
+        ]
+      },
+      {
+        "url": "/admin/general/sites/site-management",
+        "name": "Sites",
+        "icon": "menu-icon tf-icons bx bx-package",
+        "slug": "authenticated.admin.general.sites.site-management",
+        "permissions": [
+          "view-site"
+        ]
+      },
+      {
+        "url": "/admin/general/orders/order-management",
+        "name": "Orders",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.admin.general.orders.order-management",
+        "permissions": [
+          "view-order"
+        ]
+      },
+      {
+        "name": "Billing ",
+        "icon": "menu-icon tf-icons bx bx-food-menu",
+        "slug": [
+          "authenticated.admin.manage.approved.seller.amount"
+        ],
+        "permissions": [
+          "view-fund"
+        ],
+        "submenu": [
+          {
+            "url": "admin/manage/approved-admin/?",
+            "name": "Requested Payments",
+            "slug": "authenticated.admin.manage.approved.seller.amount.create",
+            "permissions": [
+              "view-fund"
+            ]
+          }
+
+        ]
+      },
+      {
+        "url": "/admin/general/disputes/dispute-management",
+        "name": "Disputes",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.admin.general.disputes.dispute-management",
+        "permissions": [
+          "view-dispute"
+        ]
+      }
+    ],
+    "seller": [
+      {
+        "url": "user/seller/dashboard",
+        "name": "Dashboard",
+        "icon": "menu-icon tf-icons bx bx-home-circle",
+        "slug": "authenticated.user.seller.dashboard",
+        "permissions": []
+      },
+      {
+        "url": "user/seller/sites/site-management",
+        "name": "Sites",
+        "icon": "menu-icon tf-icons bx bx-package",
+        "slug": "authenticated.user.seller.sites.site-management",
+        "permissions": [
+          "view-product"
+        ]
+      },
+      {
+        "url": "user/seller/funds/fund-management",
+        "name": "Funds",
+        "icon": "menu-icon tf-icons bx bx-money",
+        "slug": "authenticated.user.seller.funds.fund-management",
+        "permissions": [
+          "view-fund"
+        ]
+      },
+      {
+        "url": "user/seller/orders/order-management",
+        "name": "Orders",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.user.seller.orders.order-management",
+        "permissions": [
+          "view-order"
+        ]
+      },
+      {
+        "name": "Billing ",
+        "icon": "menu-icon tf-icons bx bx-food-menu",
+        "slug": [
+          "authenticated.user.seller.withdrawal-request.management",
+          "authenticated.user.seller.history"
+        ],
+        "permissions": [
+          "view-fund"
+        ],
+        "submenu": [
+          {
+            "url": "user/seller/withdrawal-request/withdrawal-request-management",
+            "name": "Payment Transaction",
+            "slug": "authenticated.user.seller.withdrawal-request.management",
+            "permissions": [
+              "view-fund"
+            ]
+          },
+          {
+            "url": "user/seller/withdrawal-history",
+            "name": "Withdrawal History",
+            "slug": "authenticated.user.seller.history",
+            "permissions": [
+              "view-fund"
+            ]
+          }
+
+        ]
+      },
+
+      {
+        "url": "user/disputes/dispute-management",
+        "name": "Disputes",
+        "icon": "menu-icon tf-icons bx bx-conversation",
+        "slug": "authenticated.user.disputes.dispute-management"
+      },
+      {
+        "url": "user/seller/reviews/reviews-management",
+        "name": "Reviews",
+        "icon": "menu-icon tf-icons bx bx-star",
+        "slug": "authenticated.user.seller.reviews.management"
+      },
+      {
+        "url": "user/tickets/ticket-management",
+        "name": "Ticket",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.user.tickets.ticket-management",
+        "permissions": [
+          "view-ticket"
+        ]
+      },
+
+      {
+        "url": "user/seller/chats/",
+        "name": "Chat",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.user.seller.chats.chat-management",
+        "permissions": [
+          "view-chat"
+        ]
+      }
+
+    ],
+    "buyer": [
+      {
+        "url": "user/buyer/dashboard",
+        "name": "Dashboard",
+        "icon": "menu-icon tf-icons bx bx-home-circle",
+        "slug": "authenticated.user.buyer.dashboard",
+        "permissions": []
+      },
+      {
+        "url": "user/buyer/sites/site-management",
+        "name": "Sites",
+        "icon": "menu-icon tf-icons bx bx-package",
+        "slug": "authenticated.user.buyer.sites.site-management",
+        "permissions": [
+          "view-site"
+        ]
+      },
+      {
+        "url": "user/buyer/funds/fund-management",
+        "name": "Funds",
+        "icon": "menu-icon tf-icons bx bx-money",
+        "slug": "authenticated.user.buyer.funds.fund-management",
+        "permissions": [
+          "view-fund"
+        ]
+      },
+      {
+        "url": "user/tickets/ticket-management",
+        "name": "Ticket",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.user.tickets.ticket-management",
+        "permissions": [
+          "view-ticket"
+        ]
+      },
+
+      {
+        "url": "user/disputes/dispute-management",
+        "name": "Disputes",
+        "icon": "menu-icon tf-icons bx bx-conversation",
+        "slug": "authenticated.user.disputes.dispute-management"
+      },
+      {
+        "url": "user/buyer/orders/order-management",
+        "name": "Orders",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.user.buyer.orders.order-management",
+        "permissions": [
+          "view-order"
+        ]
+      },
+      {
+        "url": "user/buyer/reviews/reviews-management",
+        "name": "Reviews",
+        "icon": "menu-icon tf-icons bx bx-star",
+        "slug": "authenticated.user.buyer.reviews.management"
+      },
+
+      {
+        "url": "user/buyer/chats/",
+        "name": "Chat",
+        "icon": "menu-icon tf-icons bx bx-chat",
+        "slug": "authenticated.user.buyer.chats",
+        "permissions": [
+          "view-chat"
+        ]
+      }
+    ]
+  }
+}

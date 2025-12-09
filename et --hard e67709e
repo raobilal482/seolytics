@@ -1,0 +1,26 @@
+[33me67709e[m[33m ([m[1;36mHEAD -> [m[1;32mbilal-dev2[m[33m, [m[1;31morigin/bilal-dev2[m[33m)[m HEAD@{0}: reset: moving to e67709e
+[33me67709e[m[33m ([m[1;36mHEAD -> [m[1;32mbilal-dev2[m[33m, [m[1;31morigin/bilal-dev2[m[33m)[m HEAD@{1}: checkout: moving from 8a41cfa330677f0a1434b953a9607e9ee8a7bab3 to bilal-dev2
+[33m8a41cfa[m HEAD@{2}: commit: update price order site and some other things
+[33mc1117e8[m HEAD@{3}: commit: chat listener not working
+[33m767f595[m[33m ([m[1;31morigin/dev[m[33m)[m HEAD@{4}: pull origin dev (start): checkout 767f595f1cee2fc81518869080a4622fd04ea1d0
+[33me67709e[m[33m ([m[1;36mHEAD -> [m[1;32mbilal-dev2[m[33m, [m[1;31morigin/bilal-dev2[m[33m)[m HEAD@{5}: commit: chat
+[33m09260be[m HEAD@{6}: checkout: moving from dev to bilal-dev2
+[33mf1303e8[m[33m ([m[1;32mdev[m[33m)[m HEAD@{7}: pull origin dev: Fast-forward
+[33mc7e2d4b[m HEAD@{8}: checkout: moving from bilal-dev2 to dev
+[33m09260be[m HEAD@{9}: commit: one to one chat without socket
+[33mf41d9e6[m HEAD@{10}: commit: chat startup
+[33m522d5af[m HEAD@{11}: commit: update credentials
+[33mfd70936[m HEAD@{12}: commit: update dispute system
+[33mc90ff0c[m HEAD@{13}: commit: Update Dispates
+[33mdd65b39[m HEAD@{14}: commit: dispute update also add comment on disputes and status
+[33mfccab28[m HEAD@{15}: commit: all filters done
+[33m220a1a5[m HEAD@{16}: pull origin dev: Fast-forward
+[33m4c12edf[m HEAD@{17}: commit: site filter buyer/seller/admin
+[33m62b42cb[m HEAD@{18}: commit: imporve ticketcomment
+[33mc7e2d4b[m HEAD@{19}: pull origin dev: Fast-forward
+[33m3492fa3[m HEAD@{20}: checkout: moving from dev to bilal-dev2
+[33mc7e2d4b[m HEAD@{21}: pull origin dev: Fast-forward
+[33mf3bfeea[m HEAD@{22}: checkout: moving from bilal-dev2 to dev
+[33m3492fa3[m HEAD@{23}: commit: Comments on tickers are done
+[33md86cd6f[m HEAD@{24}: commit: bugs resolved after merge with sir asad
+[33mf3bfeea[m HEAD@{25}: pull origin dev: Fast-forward
